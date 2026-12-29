@@ -1,0 +1,10 @@
+{
+  "account": "5HKAjS25KqEMDcwtBX934dDtrhKBksrPGys49XMymuPVCsuy",
+  "endpoint": "https://flop31.tora-ai.jp",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-8174561600",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-8174561856",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-8174670997"
+  ]
+}

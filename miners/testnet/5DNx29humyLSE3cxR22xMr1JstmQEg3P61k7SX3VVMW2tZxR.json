@@ -1,0 +1,8 @@
+{
+  "account": "5DNx29humyLSE3cxR22xMr1JstmQEg3P61k7SX3VVMW2tZxR",
+  "endpoint": "https://m30.binloan.xyz",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/220"
+  ]
+}

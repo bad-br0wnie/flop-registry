@@ -1,0 +1,8 @@
+{
+  "account": "5GhJkDwt29AiG2KjeSmcmvCDSgzLayEnD1FBAXsmmfeQVuLB",
+  "endpoint": "https://flop.chartduck.com",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/220"
+  ]
+}

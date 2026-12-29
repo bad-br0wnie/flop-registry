@@ -1,0 +1,10 @@
+{
+  "account": "5Gshj17E3RmtsAGn4THwdPXsPojr1xBsQtrRuqGSz6zjCYzH",
+  "endpoint": "https://38.80.123.165.nip.io",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/4628",
+    "https://github.com/flop-labs/network/issues/4444",
+    "https://github.com/flop-labs/network/issues/4444#issuecomment-8058278090"
+  ]
+}

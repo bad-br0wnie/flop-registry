@@ -1,0 +1,8 @@
+{
+  "account": "5EHuKbENgTqK2biNXz6ZjduGrKK7vTU2JmqKqHtJFgMMjGWY",
+  "endpoint": "https://edge-92.f.tensornet.app",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/220"
+  ]
+}
